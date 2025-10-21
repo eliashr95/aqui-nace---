@@ -1,6 +1,6 @@
 # 🌱 Aquí Nace
 
-Proyecto educativo para la gestión sostenible del agua en comunidades rurales. Desarrollado como iniciativa personal con enfoque técnico y sostenible.
+Sitio web profesional desarrollado para microempresas con enfoque en sostenibilidad. Este proyecto fue encargado para ayudar a gente de barrios rurales y está orientado a promover prácticas responsables mediante soluciones digitales modernas.
 
 ## 🚀 Tecnologías utilizadas
 
