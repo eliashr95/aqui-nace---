@@ -1,0 +1,43 @@
+---
+const testimonials = [
+  {
+    name: "María López",
+    role: "Agricultora local",
+    quote:
+      "Gracias a Aquí Nace, ahora entiendo cómo aprovechar mejor el agua de lluvia. ¡Una iniciativa que realmente empodera!",
+  },
+  {
+    name: "Carlos Méndez",
+    role: "Estudiante de Ingeniería Ambiental",
+    quote:
+      "Este proyecto me inspiró a desarrollar soluciones sostenibles en mi comunidad. Es un ejemplo claro de impacto positivo.",
+  },
+  {
+    name: "Ana Torres",
+    role: "Docente rural",
+    quote:
+      "Aquí Nace ha sido una herramienta educativa increíble. Mis estudiantes están más conscientes del valor del agua.",
+  },
+];
+---
+
+<section class="bg-white py-16 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-base font-semibold text-green-600 tracking-wide uppercase">Testimonios</h2>
+    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+      Voces que inspiran
+    </p>
+  </div>
+
+  <div class="mt-10 space-y-12 max-w-4xl mx-auto">
+    {testimonials.map((testimonial) => (
+      <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+        <p class="text-lg text-gray-700 italic">“{testimonial.quote}”</p>
+        <div class="mt-4 text-right">
+          <p class="text-sm font-semibold text-gray-900">{testimonial.name}</p>
+          <p class="text-sm text-gray-500">{testimonial.role}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
